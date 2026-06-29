@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="plugin" version="4.0" group="system">
+    <name>Canonical URLs</name>
+    <author>BB</author>
+    <version>4.0.0</version>
+    <description>Plugin to inject canonical URLs into the head section of the page.</description>
+    <files>
+        <filename plugin="canonicalurls">canonicalurls.php</filename>
+    </files>
+</extension>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="package" version="4.0" method="upgrade">
+    <name>Canonical URLs Package</name>
+    <packagename>canonicalurls</packagename>
+    <version>4.0.0</version>
+    <url></url>
+    <packager>BB</packager>
+    <packagerurl></packagerurl>
+    <description>Zestaw narzędzi Canonical URLs (Komponent + System Plugin) do zarządzania linkami kanonicznymi.</description>
+    <files folder="packages">
+        <file type="component" id="canonicalurlsfromsitemap">com_canonicalurlsfromsitemap.zip</file>
+        <file type="plugin" id="canonicalurls" group="system">plg_system_canonicalurls.zip</file>
+    </files>
+</extension>

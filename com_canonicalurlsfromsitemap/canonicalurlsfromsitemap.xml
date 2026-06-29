@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="component" version="3.0" method="upgrade">
+    <name>com_canonicalurlsfromsitemap</name>
+    <author>BB</author>
+    <version>4.0.0</version>
+    <description>Component to manage canonical URLs based on Sitemap XML.</description>
+    
+    <scriptfile>script.php</scriptfile>
+    <install>
+        <sql>
+            <file driver="mysql" charset="utf8">sql/install.mysql.utf8.sql</file>
+        </sql>
+    </install>
+    <uninstall>
+        <sql>
+            <file driver="mysql" charset="utf8">sql/uninstall.mysql.utf8.sql</file>
+        </sql>
+    </uninstall>
+    <update>
+        <schemas>
+            <schemapath type="mysql">sql/updates/mysql</schemapath>
+        </schemas>
+    </update>
+
+    <administration>
+        <menu>Canonical URLs</menu>
+        <files folder="admin">
+            <folder>controllers</folder>
+            <folder>models</folder>
+            <folder>views</folder>
+            <folder>sql</folder>
+            <folder>images</folder>
+            <file>canonicalurlsfromsitemap.php</file>
+            <file>controller.php</file>
+        </files>
+    </administration>
+
+    <site>
+        <files folder="site">
+            <file>canonicalurlsfromsitemap.php</file>
+        </files>
+    </site>
+
+</extension>

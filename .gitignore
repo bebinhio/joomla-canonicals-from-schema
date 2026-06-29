@@ -1,0 +1,15 @@
+# Pliki tekstowe
+*.txt
+
+# Paczki ZIP
+*.zip
+
+# Buildy
+build/
+builds/
+
+# Folder packages
+packages/
+
+# Design
+design/
